@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> Hermit-rs is now developed in the [kernel repository](https://github.com/hermit-os/kernel), which contains the crates [`hermit`](https://github.com/hermit-os/kernel/tree/main/crates/hermit) and [`hermit-abi`](https://github.com/hermit-os/kernel/tree/main/crates/hermit-abi), the [examples](https://github.com/hermit-os/kernel/tree/main/examples), and the [benchmarks](https://github.com/hermit-os/kernel/tree/main/benches).
+> Open issues and pull requests will be migrated to the kernel repository step by step.
+
 <img width="256" align="right" src="https://github.com/hermit-os/.github/blob/main/logo/hermit-logo.svg" />
 
 # Hermit for Rust
